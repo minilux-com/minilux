@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://minilux-59io.netlify.app/sitemap.xml
+Sitemap: https://minilux-idgv.netlify.app/sitemap.xml
